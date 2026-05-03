@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Joshitha J | AI/ML Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;700&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Space Grotesk', sans-serif;
+      background: radial-gradient(circle at top left, #0ea5e9, #0f172a 35%, #020617 100%);
+      color: white;
+      overflow-x: hidden;
+    }
+
+    .bg-grid {
+      position: fixed;
+      inset: 0;
+      background-image:
+        linear-gradient(rgba(255,255,255,0.05) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255,255,255,0.05) 1px, transparent 1px);
+      background-size: 40px 40px;
+      z-index: -2;
+    }
+
+    .glow {
+      position: fixed;
+      width: 500px;
+      height: 500px;
+      border-radius: 50%;
+      background: rgba(14,165,233,0.2);
+      filter: blur(100px);
+      z-index: -1;
+      animation: float 12s ease-in-out infinite;
+    }
+
+    .glow.one { top: -100px; left: -100px; }
+    .glow.two { bottom: -150px; right: -100px; animation-delay: 3s; }
+
+    @keyframes float {
+      0%, 100% { transform: translateY(0) translateX(0); }
+      50% { transform: translateY(30px) translateX(20px); }
+    }
+
+    .container {
+      width: min(1200px, 90%);
+      margin: auto;
+    }
+
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 2rem 0;
+    }
+
+    .logo {
+      font-size: 2rem;
+      font-weight: 700;
+      background: linear-gradient(90deg, #67e8f9, #ffffff);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .hero {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      text-align: center;
+    }
+
+    .hero-content {
+      width: 100%;
+    }
+
+    .hero h1 {
+      font-size: clamp(3.5rem, 8vw, 7rem);
+      line-height: 1;
+      margin-bottom: 1rem;
+    }
+
+    .hero h2 {
+      font-size: clamp(1.5rem, 3vw, 2.5rem);
+      color: #67e8f9;
+      margin-bottom: 1.5rem;
+    }
+
+    .hero p {
+      max-width: 750px;
+      margin: auto;
+      font-size: 1.2rem;
+      line-height: 1.8;
+      color: #dbeafe;
+    }
+
+    .section {
+      padding: 6rem 0;
+    }
+
+    .section-title {
+      font-size: 3rem;
+      text-align: center;
+      margin-bottom: 3rem;
+    }
+
+    .grid {
+      display: grid;
+      gap: 2rem;
+    }
+
+    .grid-2 { grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); }
+    .grid-3 { grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); }
+
+    .card {
+      background: rgba(255,255,255,0.08);
+      border: 1px solid rgba(255,255,255,0.15);
+      backdrop-filter: blur(20px);
+      border-radius: 24px;
+      padding: 2rem;
+      transition: all 0.4s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-10px);
+      border-color: rgba(103,232,249,0.5);
+      box-shadow: 0 20px 40px rgba(14,165,233,0.2);
+    }
+
+    .skills-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+      justify-content: center;
+    }
+
+    .skill-tag {
+      padding: 0.9rem 1.4rem;
+      background: linear-gradient(135deg, rgba(14,165,233,0.25), rgba(59,130,246,0.25));
+      border: 1px solid rgba(103,232,249,0.3);
+      border-radius: 999px;
+    }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 1.5rem;
+    }
+
+    .contact-item {
+      text-align: center;
+      padding: 2rem;
+    }
+
+    footer {
+      text-align: center;
+      padding: 2rem 0 4rem;
+      color: #bfdbfe;
+    }
+  </style>
+</head>
+<body>
+  <div class="bg-grid"></div>
+  <div class="glow one"></div>
+  <div class="glow two"></div>
+
+  <div class="container">
+    <nav>
+      <div class="logo">Joshitha J</div>
+    </nav>
+
+    <section class="hero">
+      <div class="hero-content">
+        <h1>Joshitha J</h1>
+        <h2>Aspiring AI/ML Engineer</h2>
+        <p>
+          Passionate about Artificial Intelligence and Machine Learning, dedicated to building innovative solutions,
+          exploring emerging technologies, and creating meaningful impact through intelligent systems.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2 class="section-title">About Me</h2>
+      <div class="card">
+        <p>
+          I am an aspiring AI/ML Engineer with a strong enthusiasm for learning, innovation, and problem-solving.
+          I enjoy exploring the latest advancements in Artificial Intelligence, Machine Learning, and Data Science.
+          My journey is driven by curiosity, creativity, and a commitment to continuous growth.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2 class="section-title">Education</h2>
+      <div class="card">
+        <h3>B.E. Computer Science and Engineering</h3>
+        <p>Specialization in Artificial Intelligence and Machine Learning</p>
+        <p>Sri Sairam Institute of Technology, Chennai</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2 class="section-title">Skills</h2>
+      <div class="skills-list">
+        <div class="skill-tag">Python Programming</div>
+        <div class="skill-tag">Machine Learning</div>
+        <div class="skill-tag">Artificial Intelligence</div>
+        <div class="skill-tag">Data Analysis</div>
+        <div class="skill-tag">Problem Solving</div>
+        <div class="skill-tag">Communication Skills</div>
+        <div class="skill-tag">Critical Thinking</div>
+        <div class="skill-tag">Team Collaboration</div>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2 class="section-title">Certifications</h2>
+      <div class="grid grid-2">
+        <div class="card">Python for Data Science – Infiter</div>
+        <div class="card">Developing Soft Skills – Infiter</div>
+        <div class="card">Enhancing Soft Skills – Infiter</div>
+        <div class="card">Joy of Computing Using Python</div>
+        <div class="card">NPTEL Certifications</div>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2 class="section-title">Achievements</h2>
+      <div class="card">
+        <p>
+          A dedicated sportsperson with notable achievements in athletics and extracurricular activities,
+          demonstrating discipline, perseverance, leadership, and teamwork.
+        </p>
+      </div>
+    </section>
+
+    <section class="section" id="contact">
+      <h2 class="section-title">Contact Me</h2>
+      <div class="contact-grid">
+        <div class="card contact-item">
+          <h3>Email</h3>
+          <p>joshita893@gmail.com</p>
+        </div>
+        <div class="card contact-item">
+          <h3>Phone</h3>
+          <p>730-570-4039</p>
+        </div>
+        <div class="card contact-item">
+          <h3>LinkedIn</h3>
+          <p>https://www.linkedin.com/in/joshitha-j-j-168328340?utm_source=share_via&utm_content=profile&utm_medium=member_android</p>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      © 2026 Joshitha J | Designed with passion and innovation
+    </footer>
+  </div>
+</body>
+</html>
